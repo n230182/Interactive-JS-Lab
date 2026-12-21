@@ -88,19 +88,501 @@
         </div>
     </section>
     <section id="js-functions">
-
+        <h1>JavaScript Functions</h1>
+        <div class="types">
+            <h2>Functions</h2>
+            <p>A function is a reusable block of code designed to perform a particular task.
+            Functions execute when they are called or invoked.</p>
+            <div>
+                <div class="A">
+                    <h3>Function Declaration</h3>
+                    <p>A function defined using the function keyword followed by a function
+                        name.</p>
+                    <button class="dec">Execute Function Declaration</button>
+                </div>
+                <div class="B">
+                    <h3>Function Expression</h3>
+                    <p>A function assigned to a variable. It can be named or anonymous</p>
+                    <button class="exp">Function Expression</button>
+                </div>
+                <div class="C">
+                    <h3>Arrow Function</h3>
+                    <p>A shorter way of writing function expressions using the =&gt; syntax</p>
+                    <button class="arrow">Arrow Function</button>
+                </div>
+                <div class="D">
+                    <h3>Anonymous Function</h3>
+                    <p>A function without a name, commonly used as a callback or event handler</p>
+                    <button class="anonymous">Anonymous Function</button>
+                </div>
+                <div class="E">
+                    <h3>Immediately Invoked Function Expression (IIFE)</h3>
+                    <p>A function that executes immediately after it is defined</p>
+                    <button class="iife">IIFE</button>
+                </div>
+            </div>
+        </div>
+        <div class="Param-Return">
+            <div class="with-param">
+                <h3>Function with Parameters</h3>
+                <p>A function that accepts input values through parameters to perform an
+                    operation</p>
+                <pre>
+function addToCart(item, quantity) {
+    console.log(item, quantity);
+}
+addToCart("Biryani", 2);
+                </pre>
+            </div>
+            <div class="without-param">
+                <h3>Function without Parameters</h3>
+                <p>A function that does not accept any input parameters</p>
+                <pre>
+function welcome() {
+    console.log("Welcome to RGUKT Canteen");
+}
+welcome();
+                </pre>
+            </div>
+            <div class="with-return">
+                <h3>Function with Return Value</h3>
+                <p>A function that returns a result to the calling statement using the return
+                keyword.</p>
+                <pre>
+function calculateBill(price, quantity) {
+    return price * quantity;
+}
+let bill = calculateBill(100, 3);
+console.log(bill);
+                </pre>
+            </div>
+            <div class="without-return">
+                <h3>Function without Return Value</h3>
+                <p>A function that performs an operation without 
+                    explicitly returning a result</p>
+                <pre>
+function showMessage() {
+    console.log("Order placed successfully");
+}
+                </pre>
+            </div>
+        </div>
     </section>
     <section id="js-events">
-
+        <h1>JavaScript Events</h1>
+        <p>Events are actions or occurrences detected by the browser, such as mouse clicks,
+            keyboard input, form submission and changes in HTML elements.
+            JavaScript can respond to these events by executing appropriate functions.</p>
+        <div class="mouse-events">
+            <h2>1. Mouse Events</h2>
+            <p>Mouse events occur when users interact with elements using a mouse or pointing device.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Definition</th>
+                        <th>Use Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>click</td>
+                        <td>Occurs when an element is clicked.</td>
+                        <td>Add food item to cart.</td>
+                    </tr>
+                    <tr>
+                        <td>dblclick</td>
+                        <td>Occurs when an element is double-clicked.</td>
+                        <td>Display food item details.</td>
+                    </tr>
+                    <tr>
+                        <td>mouseover</td>
+                        <td>Occurs when the mouse pointer enters an element.</td>
+                        <td>Highlight a food card.</td>
+                    </tr>
+                    <tr>
+                        <td>mouseout</td>
+                        <td>Occurs when the mouse pointer leaves an element.</td>
+                        <td>Remove card highlighting.</td>
+                    </tr>
+                    <tr>
+                        <td>mousedown</td>
+                        <td>Occurs when a mouse button is pressed.</td>
+                        <td>Change button appearance.</td>
+                    </tr>
+                    <tr>
+                        <td>mouseup</td>
+                        <td>Occurs when a mouse button is released.</td>
+                        <td>Restore button appearance.</td>
+                    </tr>
+                    <tr>
+                        <td>mousemove</td>
+                        <td>Occurs when the pointer moves over an element.</td>
+                        <td>Track pointer position.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>Practical Demonstration</h3>
+            <div class="event-demo">
+                <div class="event-food-card" id="eventFoodCard">
+                    <h3>Chicken Biryani</h3>
+                    <p>Price: ₹150</p>
+                    <p>Interact with this card using your mouse.</p>
+                    <button id="eventAddBtn">Add to Cart</button>
+                </div>
+                <p id="mouseEventOutput"></p>
+                <button id="testMouseBtn">Test Mouse Events</button>
+            </div>
+        </div>
+        <div class="keyboard-events">
+            <h2>2. Keyboard Events</h2>
+            <p>Keyboard events occur when users press or release keys on their keyboard.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Definition</th>
+                        <th>Use Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>keydown</td>
+                        <td>Occurs when a keyboard key is pressed.</td>
+                        <td>Detect search input.</td>
+                    </tr>
+                    <tr>
+                        <td>keyup</td>
+                        <td>Occurs when a keyboard key is released.</td>
+                        <td>Update search results.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>Practical Demonstration</h3>
+            <div class="event-demo">
+                <label for="foodSearch">Search Food Items:</label>
+                <input type="text" id="foodSearch" placeholder="Type a food item...">
+                <p id="keyboardEventOutput">Press any key to see the detected key.</p>
+                <button id="testKeyboardBtn">Test Keyboard Events</button>
+            </div>
+        </div>
+        <div class="form-events">
+            <h2>3. Form Events</h2>
+            <p>Form events occur when users interact with input fields, select elements and forms.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Definition</th>
+                        <th>Use Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>submit</td>
+                        <td>Occurs when a form is submitted.</td>
+                        <td>Place a food order.</td>
+                    </tr>
+                    <tr>
+                        <td>input</td>
+                        <td>Occurs whenever the value of an input changes.</td>
+                        <td>Update quantity or search results.</td>
+                    </tr>
+                    <tr>
+                        <td>change</td>
+                        <td>Occurs when a value is changed and committed.</td>
+                        <td>Update food category selection.</td>
+                    </tr>
+                    <tr>
+                        <td>focus</td>
+                        <td>Occurs when an element receives focus.</td>
+                        <td>Highlight a form field.</td>
+                    </tr>
+                    <tr>
+                        <td>blur</td>
+                        <td>Occurs when an element loses focus.</td>
+                        <td>Validate a customer name field.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>Practical Demonstration – Order Form</h3>
+            <div class="event-demo">
+                <form id="eventOrderForm">
+                    <label for="customerName">Customer Name:</label>
+                    <input type="text" id="customerName" placeholder="Enter your name">
+                    <label for="foodCategory">Food Category:</label>
+                    <select id="foodCategory">
+                        <option value="">Select Category</option>
+                        <option value="Veg">Vegetarian</option>
+                        <option value="Non-Veg">Non-Vegetarian</option>
+                        <option value="Drinks">Beverages</option>
+                    </select>
+                    <label for="foodQuantity">Quantity:</label>
+                    <input type="number" id="foodQuantity" min="1" value="1">
+                    <button type="submit" id="placeEventOrderBtn">Place Order</button>
+                </form>
+                <p id="formEventOutput"></p>
+                <button id="testFormBtn">Test Form Events</button>
+            </div>
+        </div>
+        <div class="window-events">
+            <h2>4. Window and Document Events</h2>
+            <p>Window and document events occur when the browser window or webpage undergoes certain changes.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Event</th>
+                        <th>Definition</th>
+                        <th>Use Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>load</td>
+                        <td>Occurs when the page and its dependent resources finish loading.</td>
+                        <td>Initialize the application.</td>
+                    </tr>
+                    <tr>
+                        <td>DOMContentLoaded</td>
+                        <td>Occurs when HTML parsing is complete.</td>
+                        <td>Load initial application data.</td>
+                    </tr>
+                    <tr>
+                        <td>resize</td>
+                        <td>Occurs when the browser window is resized.</td>
+                        <td>Adjust application layout.</td>
+                    </tr>
+                    <tr>
+                        <td>scroll</td>
+                        <td>Occurs when the document is scrolled.</td>
+                        <td>Display a back-to-top button.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3>Practical Demonstration</h3>
+            <div class="event-demo">
+                <p id="windowEventOutput">Resize or scroll the browser window to observe these events.</p>
+            </div>
+        </div>
     </section>
     <section id="js-event-triggers">
+        <h1>JavaScript Event Triggers and Event Handling</h1>
+        <h2>1. Event Handling</h2>
+        <p>Event handling is the process of associating a JavaScript function with an event
+            so that the function executes when that event occurs.</p>
+        <div class="event-handling">
+            <h3>A. Inline Event Handling</h3>
+            <p>Writing an event handler directly inside an HTML element.</p>
+            <p>Use Case: Demonstrating basic button interaction.</p>
+            <pre>
+&lt;button onclick="showMessage()"&gt;
+    Click Me
+&lt;/button&gt;
+            </pre>
+            <button id="inlineEventBtn">Trigger Inline Event</button>
+            <p id="inlineEventOutput"></p>
+        </div>
+        <div class="event-handling">
+            <h3>B. DOM Event Property</h3>
+            <p>Assigning a JavaScript function to an HTML element's event property.</p>
+            <p>Use Case: Handling a button click through JavaScript.</p>
+            <pre>
+document.getElementById("orderBtn").onclick = function() {
+    console.log("Order clicked");
+};
+            </pre>
+            <button id="domEventBtn">Trigger DOM Event Property</button>
+            <p id="domEventOutput"></p>
+        </div>
+        <div class="event-handling">
+            <h3>C. addEventListener()</h3>
+            <p>Attaches an event handler to an HTML element without directly modifying its HTML event attributes.</p>
+            <p>Use Case: Handling multiple interactions on the same element.</p>
+            <pre>
+const button = document.getElementById("cartBtn");
 
+button.addEventListener("click", function() {
+    console.log("Added to cart");
+});
+            </pre>
+            <button id="listenerEventBtn">Trigger Event</button>
+            <p id="listenerEventOutput"></p>
+        </div>
+        <div class="event-handling">
+            <h3>D. removeEventListener()</h3>
+            <p>Removes a previously registered event handler.</p>
+            <p>Use Case: Disabling an event handler after a particular operation.</p>
+            <pre>
+function showMessage() {
+    console.log("Welcome");
+}
+
+button.addEventListener("click", showMessage);
+button.removeEventListener("click", showMessage);
+            </pre>
+            <button id="removeEventBtn">Remove Event Listener</button>
+            <p id="removeEventOutput"></p>
+        </div>
+        <h2>2. Programmatically Triggering Events</h2>
+        <div class="event-trigger">
+            <h3>A. click()</h3>
+            <p>Programmatically triggers the click action on an HTML element.</p>
+            <p>Use Case: Automatically triggering the Add to Cart button.</p>
+            <pre>
+document.getElementById("cartBtn").click();
+            </pre>
+            <button id="autoAddBtn">Auto Add to Cart</button>
+            <p id="autoAddOutput"></p>
+        </div>
+        <div class="event-trigger">
+            <h3>B. dispatchEvent()</h3>
+            <p>Dispatches an event to an HTML element programmatically.</p>
+            <p>Use Case: Triggering a custom event after adding an item to the cart.</p>
+            <pre>
+const event = new Event("itemAdded");
+
+document.getElementById("cart")
+    .dispatchEvent(event);
+
+document.getElementById("cart")
+    .addEventListener("itemAdded", function() {
+        console.log("Cart updated");
+    });
+            </pre>
+            <button id="triggerEventBtn">Trigger Event</button>
+            <p id="triggerEventOutput"></p>
+        </div>
+        <div class="event-trigger">
+            <h3>C. Custom Events</h3>
+            <p>Custom events are user-defined events created to communicate application-specific actions.</p>
+            <p>Use Case: Notifying different application sections when an order is placed.</p>
+            <pre>
+const orderEvent = new CustomEvent("orderPlaced", {
+    detail: {
+        orderId: 101,
+        status: "Success"
+    }
+});
+
+document.dispatchEvent(orderEvent);
+            </pre>
+            <button id="customEventBtn">Generate Custom Event</button>
+            <p id="customEventOutput"></p>
+        </div>
     </section>
     <section id="js-popup-boxes">
+        <h1>JavaScript Popup Boxes</h1>
+        <p>JavaScript popup boxes are browser-provided dialog boxes used to display messages,
+            request confirmation or collect simple input from users.</p>
+        <div class="popup-types">
+            <div class="alert-box">
+                <h2>1. Alert Box</h2>
+                <p>Displays a message to the user with an OK button.</p>
+                <p>Use Case: Displaying a successful order notification.</p>
+                <pre>
+alert("Order placed successfully!");
+                </pre>
+                <button id="alertBtn">Alert Box</button>
+            </div>
+            <div class="confirm-box">
+                <h2>2. Confirm Box</h2>
+                <p>Displays a message with OK and Cancel buttons and returns a Boolean value.</p>
+                <p>Use Case: Asking the customer to confirm an order before placing it.</p>
+                <pre>
+let result = confirm("Do you want to place the order?");
 
+if (result) {
+    console.log("Order Confirmed");
+} else {
+    console.log("Order Cancelled");
+}
+                </pre>
+                <button id="confirmBtn">Confirm Order</button>
+            </div>
+            <div class="prompt-box">
+                <h2>3. Prompt Box</h2>
+                <p>Displays a dialog box that requests input from the user and returns the
+                    entered value as a string, or null if cancelled.</p>
+                <p>Use Case: Asking the customer to enter their name.</p>
+                <pre>
+let customerName = prompt("Enter your name:");
+console.log(customerName);
+                </pre>
+                <button id="promptBtn">Enter Customer Name</button>
+                <p id="promptOutput"></p>
+            </div>
+        </div>
     </section>
     <section id="foodmenu-shoppingcart">
-
+        <h1>Campus Canteen Ordering System</h1>
+        <p>Explore our food menu, add your favourite items to the cart and place your order.</p>
+        <div class="food-menu">
+            <h2>Food Menu</h2>
+            <div class="food-items">
+                <div class="food-card">
+                    <h3>Veg Fried Rice</h3>
+                    <p>Price: ₹80</p>
+                    <button class="add-cart-btn" data-name="Veg Fried Rice" data-price="80">
+                        Add to Cart
+                    </button>
+                </div>
+                <div class="food-card">
+                    <h3>Chicken Biryani</h3>
+                    <p>Price: ₹150</p>
+                    <button class="add-cart-btn" data-name="Chicken Biryani" data-price="150">
+                        Add to Cart
+                    </button>
+                </div>
+                <div class="food-card">
+                    <h3>Masala Dosa</h3>
+                    <p>Price: ₹60</p>
+                    <button class="add-cart-btn" data-name="Masala Dosa" data-price="60">
+                        Add to Cart
+                    </button>
+                </div>
+                <div class="food-card">
+                    <h3>Sandwich</h3>
+                    <p>Price: ₹50</p>
+                    <button class="add-cart-btn" data-name="Sandwich" data-price="50">
+                        Add to Cart
+                    </button>
+                </div>
+                <div class="food-card">
+                    <h3>Fresh Juice</h3>
+                    <p>Price: ₹40</p>
+                    <button class="add-cart-btn" data-name="Fresh Juice" data-price="40">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="shopping-cart">
+            <h2>Shopping Cart</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Food Item</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="cartItems">
+                    <tr>
+                        <td colspan="5">Your cart is empty.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="bill-details">
+                <p>Subtotal: ₹<span id="subtotal">0</span></p>
+                <p>GST: ₹<span id="gstAmount">0</span></p>
+                <p>Discount: ₹<span id="discountAmount">0</span></p>
+                <h3>Final Total: ₹<span id="finalTotal">0</span></h3>
+                <button id="placeOrderBtn">Place Order</button>
+            </div>
+            <p id="orderOutput"></p>
+        </div>
     </section>
 </body>
 </html>
