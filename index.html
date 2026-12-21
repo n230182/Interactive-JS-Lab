@@ -20,10 +20,72 @@
         </nav>
     </header>
     <section id="Home">
-        
+        <h1>Welcome to Interactive-JS!</h1>
+        <p>Learn JavaScript by exploring interactive demonstrations
+           and building a Campus Canteen Ordering System.</p>
+        <a href="#js-variables-scope" class="explore-btn">
+            Start Exploring
+        </a>
     </section>
     <section id="js-variables-scope">
-
+        <h1>JavaScript Variables & Scope</h1>
+        <div class="variables">
+            <h2>Variables</h2>
+            <p>Variables are named containers used to store and manipulate data in a
+            JavaScript program</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Declaration</th>
+                        <th>Description</th>
+                        <th>Reassignment</th>
+                        <th>Redeclaration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>var</th>
+                        <td>Function-scoped or globally scoped variable</td>
+                        <td>Yes</td>
+                        <td>Yes</td>
+                    </tr>
+                    <tr>
+                        <th>let</th>
+                        <td>Block-scoped variable</td>
+                        <td>Yes</td>
+                        <td>No, within the same scope</td>
+                    </tr>
+                    <tr>
+                        <th>const</th>
+                        <td>Block-scoped variable with constant binding</td>
+                        <td>No reassignment</td>
+                        <td>No, within the same scope</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="scopes">
+            <h2>Types of Scopes</h2>
+            <dl class="scope">
+                <dt>Global Scope</dt>
+                <dd>A variable declared outside functions and blocks is available throughout its 
+                    accessible script scope</dd>
+                <dt>Function scope</dt>
+                <dd>Variables declared using var, let or const inside a function are accessible
+                    only within that function</dd>
+                <dt>Block Scope</dt>
+                <dd>Variables declared using let and const inside a block {} are accessible
+                    only within that block</dd>
+                <dt>Lexical Scope</dt>
+                <dd>An inner function can access variables declared in its outer function based on
+                    where the function is defined</dd>
+            </dl>
+        </div>
+        <div class="explore-var-scope">
+            <button id="exploreBtn">Explore Variable Scope</button>
+            <p>Inspect and see the result in console</p>
+            <pre id="scopeOutput"></pre>
+        </div>
     </section>
     <section id="js-functions">
 
