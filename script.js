@@ -1045,3 +1045,12 @@ particlesJS("home-particles",
         retina_detect: true
     }
 );
+
+// AOS
+
+AOS.init({
+    duration: 900,
+    once: false,
+    offset: 250,
+    easing: "ease-out-cubic"
+});
