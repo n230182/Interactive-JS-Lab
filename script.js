@@ -198,7 +198,7 @@ const sampleBill = calculateBill(100, 3);
 console.log("Sample Bill:", sampleBill);
 
 
-// Function without Return Value
+// Function without Return value
 
 function showMessage() {
 
@@ -962,3 +962,33 @@ document.getElementById("placeOrderBtn").addEventListener("click", function () {
     updateCart();
 
 })();
+
+
+// Typer writer
+
+const welcomeWriter = new Typewriter("#welcome-text",
+    {
+        loop: true,
+        delay: 50,
+        deleteSpeed: 40,
+        cursor: "|"
+    }
+);
+
+welcomeWriter.typeString("Welcome to Interactive-JS!")
+.pauseFor(1300).deleteAll().typeString("Welcome to RGUKT Canteen!")
+.pauseFor(1300).deleteAll().start();
+
+const introPara = new Typewriter("#intro-para",
+    {
+        loop: false,
+        delay : 60,
+        cursor : ">>"
+    }
+)
+
+introPara.typeString("Learn JavaScript by exploring interactive demonstrations \
+    and building a Campus Canteen Ordering System.")
+    .callFunction(() => {
+        document.querySelector("#intro-para .Typewriter__cursor").style.display = "none";
+    }).start()
