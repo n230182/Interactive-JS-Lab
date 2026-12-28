@@ -102,6 +102,16 @@ nav a:hover {
     align-items: center;
     text-align: center;
     background-color: #e4f1e8;
+    position: relative;
+    overflow: hidden;
+}
+
+#home-particles {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
 }
 
 #Home h1 {
@@ -114,6 +124,13 @@ nav a:hover {
     font-size: 17px;
     max-width: 600px;
     margin-bottom: 15px;
+}
+
+#Home h1,
+#Home p,
+#Home a {
+    position: relative;
+    z-index: 1;
 }
 
 .explore-btn {

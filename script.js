@@ -992,3 +992,56 @@ introPara.typeString("Learn JavaScript by exploring interactive demonstrations \
     .callFunction(() => {
         document.querySelector("#intro-para .Typewriter__cursor").style.display = "none";
     }).start()
+
+
+// Particles
+
+particlesJS("home-particles",
+    {
+        particles:{
+            number:{
+                value: 200,density:{
+                    enable:true,value_area: 700
+                }
+            },
+            color:{ value:"#18492f"},
+            shape:{ type:"polygon"},
+            opacity:{value: 0.5 },
+            size:{ value: 3, random: true},
+            line_linked: {
+                enable: false,
+                distance: 160,
+            },
+            move:{
+                enable:true,
+                speed: 1,
+                direction: "none",
+                random: true,
+                straight: false,
+                out_mode: "out"
+            }
+        },
+        interactivity:{
+            detect_on: "window",
+            events:{
+                onhover:{
+                    enable: true, mode: "repulse"
+                },
+                onclick:{
+                    enable: true,
+                    mode: "push"
+                },
+                resize: true
+            },
+            modes:{
+                repulse:{
+                    distance: 50, duration: 0.6
+                },
+                push:{
+                    particles_nb: 5
+                }
+            }
+        },
+        retina_detect: true
+    }
+);
